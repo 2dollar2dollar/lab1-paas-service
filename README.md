@@ -19,3 +19,10 @@ Open `http://localhost:3000` in your browser.
 
 - Build Command: `npm install`
 - Start Command: `npm start`
+- Runtime: Node, Plan: Free
+- Blueprint file: `render.yaml` (New → Blueprint in Render dashboard)
+
+## Links
+
+- GitHub: https://github.com/2dollar2dollar/lab1-paas-service
+- Report: [REPORT.md](./REPORT.md)
