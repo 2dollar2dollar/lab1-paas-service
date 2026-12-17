@@ -1,0 +1,16 @@
+{
+  "name": "lab1-paas-service",
+  "version": "1.0.0",
+  "description": "Simple PaaS web service for lab work #1",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
