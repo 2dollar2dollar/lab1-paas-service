@@ -22,6 +22,8 @@ Open `http://localhost:3000` in your browser.
 - Runtime: Node, Plan: Free
 - Blueprint file: `render.yaml` (New → Blueprint in Render dashboard)
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/2dollar2dollar/lab1-paas-service)
+
 ## Links
 
 - GitHub: https://github.com/2dollar2dollar/lab1-paas-service
